@@ -1,0 +1,380 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://orcid.org/0000-0002-2707-5067",
+      "@type": "Person",
+      "name": "Abhijith Padukana",
+      "givenName": "Abhijith",
+      "familyName": "Padukana",
+      "alternateName": [
+        "Padukana Abhijith",
+        "Abhijith P.",
+        "P. Abhijith"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0000-0002-2707-5067"
+      },
+      "url": "https://abhijithpadukana.com/",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Mysore"
+      },
+      "sameAs": [
+        "https://github.com/abhijith-padukana",
+        "https://www.researchgate.net/profile/Abhijith-Padukana",
+        "https://openalex.org/authors/A5021318096",
+        "https://openalex.org/authors/A5057022448"
+      ]
+    },
+    {
+      "@id": "https://doi.org/10.1016/j.tplants.2024.12.011",
+      "@type": "ScholarlyArticle",
+      "name": "Biomagnetic resonance: an innovative approach for the mitigation of plant diseases",
+      "url": "https://doi.org/10.1016/j.tplants.2024.12.011",
+      "datePublished": "2025",
+      "author": [
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "Geetha Nagaraja"
+        },
+        {
+          "@type": "Person",
+          "name": "Lam-Son Phan Tran"
+        },
+        {
+          "@type": "Person",
+          "name": "Sudisha Jogaiah"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Trends in Plant Science"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1016/j.tplants.2024.12.011"
+      },
+      "pagination": "338–339",
+      "sameAs": [
+        "https://openalex.org/works/W4406346737",
+        "https://pubmed.ncbi.nlm.nih.gov/39809656/"
+      ]
+    },
+    {
+      "@id": "https://doi.org/10.1079/9781800625037.0005",
+      "@type": "Chapter",
+      "name": "Climate-Neutral Agriculture",
+      "url": "https://doi.org/10.1079/9781800625037.0005",
+      "datePublished": "2024",
+      "author": [
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "K. A. Aditya"
+        },
+        {
+          "@type": "Person",
+          "name": "S. Bose"
+        },
+        {
+          "@type": "Person",
+          "name": "N. Geetha"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Book",
+        "name": "Climate Change and Food Security"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1079/9781800625037.0005"
+      },
+      "pagination": "75–110",
+      "publisher": {
+        "@type": "Organization",
+        "name": "CABI"
+      },
+      "sameAs": [
+        "https://openalex.org/works/W4404924529"
+      ]
+    },
+    {
+      "@id": "https://doi.org/10.1016/j.envres.2022.114498",
+      "@type": "ScholarlyArticle",
+      "name": "Warhorses in soil bioremediation: Seed biopriming with PGPF secretome to phytostimulate crop health under heavy metal stress",
+      "url": "https://doi.org/10.1016/j.envres.2022.114498",
+      "datePublished": "2023",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Nagaraja Geetha"
+        },
+        {
+          "@type": "Person",
+          "name": "Channarayapatna Ramesh Sunilkumar"
+        },
+        {
+          "@type": "Person",
+          "name": "Gurulingaiah Bhavya"
+        },
+        {
+          "@type": "Person",
+          "name": "Boregowda Nandini"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "Praveen Satapute"
+        },
+        {
+          "@type": "Person",
+          "name": "Hunthrike Shekar Shetty"
+        },
+        {
+          "@type": "Person",
+          "name": "Muthusamy Govarthanan"
+        },
+        {
+          "@type": "Person",
+          "name": "Sudisha Jogaiah"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Environmental Research"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1016/j.envres.2022.114498"
+      },
+      "pagination": "114498",
+      "sameAs": [
+        "https://openalex.org/works/W4302773587",
+        "https://pubmed.ncbi.nlm.nih.gov/36209791/"
+      ]
+    },
+    {
+      "@id": "https://doi.org/10.51966/jvas.2022.53.1.18-21",
+      "@type": "ScholarlyArticle",
+      "name": "Burn inducing device with temperature control to generate experimental cutaneous burn wounds in animal models",
+      "url": "https://doi.org/10.51966/jvas.2022.53.1.18-21",
+      "datePublished": "2022",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Anjana Satheesh"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "Reji Varghese"
+        },
+        {
+          "@type": "Person",
+          "name": "Anandu Radhakrishnan"
+        },
+        {
+          "@type": "Person",
+          "name": "P. T. Dinesh"
+        },
+        {
+          "@type": "Person",
+          "name": "George Chandy"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Veterinary and Animal Sciences"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.51966/jvas.2022.53.1.18-21"
+      },
+      "pagination": "18–21",
+      "sameAs": [
+        "https://openalex.org/works/W4226299404"
+      ]
+    },
+    {
+      "@id": "https://www.researchgate.net/publication/359157623_Influence_of_magnetic_nanoparticles_on_plant_growth_and_stress_adaptation_in_natural_environments",
+      "@type": "Chapter",
+      "name": "Influence of magnetic nanoparticles on plant growth and stress adaptation in natural environments",
+      "url": "https://www.researchgate.net/publication/359157623_Influence_of_magnetic_nanoparticles_on_plant_growth_and_stress_adaptation_in_natural_environments",
+      "datePublished": "2022",
+      "author": [
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "Bhavya G"
+        },
+        {
+          "@type": "Person",
+          "name": "Geetha N"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Book",
+        "name": "The Life of Plants in a Changing Environment"
+      },
+      "pagination": "208–228",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Cambridge Scholars Publishing"
+      }
+    },
+    {
+      "@id": "https://doi.org/10.1016/j.jhazmat.2020.124541",
+      "@type": "ScholarlyArticle",
+      "name": "Insights into nanomycoremediation: Secretomics and mycogenic biopolymer nanocomposites for heavy metal detoxification",
+      "url": "https://doi.org/10.1016/j.jhazmat.2020.124541",
+      "datePublished": "2021",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Nagaraja Geetha"
+        },
+        {
+          "@type": "Person",
+          "name": "Gurulingaiah Bhavya"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "Ravikant Shekhar"
+        },
+        {
+          "@type": "Person",
+          "name": "Karigowda Dayananda"
+        },
+        {
+          "@type": "Person",
+          "name": "Sudisha Jogaiah"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Hazardous Materials"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1016/j.jhazmat.2020.124541"
+      },
+      "pagination": "124541",
+      "sameAs": [
+        "https://openalex.org/works/W3099381254",
+        "https://pubmed.ncbi.nlm.nih.gov/33223321/"
+      ]
+    },
+    {
+      "@id": "https://www.researchgate.net/publication/335984828_CHARACTERIZATION_OF_SILVER_NANOPARTICLES_FROM_THE_ENDANGERED_MEDICINAL_PLANT_SALACIA_CHINENSIS_AND_ANALYSIS_OF_ITS_BIOACTIVE_POTENTIALS",
+      "@type": "ScholarlyArticle",
+      "name": "Characterization of Silver Nanoparticles from the Endangered Medicinal Plant Salacia chinensis and Analysis of its Bioactive Potentials",
+      "url": "https://www.researchgate.net/publication/335984828_CHARACTERIZATION_OF_SILVER_NANOPARTICLES_FROM_THE_ENDANGERED_MEDICINAL_PLANT_SALACIA_CHINENSIS_AND_ANALYSIS_OF_ITS_BIOACTIVE_POTENTIALS",
+      "datePublished": "2019",
+      "author": [
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "Bhavya G"
+        },
+        {
+          "@type": "Person",
+          "name": "Ashika P"
+        },
+        {
+          "@type": "Person",
+          "name": "Geetha N"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Life Science Edge"
+      },
+      "pagination": "43–50"
+    },
+    {
+      "@id": "https://www.jetir.org/view?paper=JETIRAD06002",
+      "@type": "ScholarlyArticle",
+      "name": "A Study on Antioxidant Activity and Membrane Integrity of Candida sp. Strain Y-01 Upon Pb Stress",
+      "url": "https://www.jetir.org/view?paper=JETIRAD06002",
+      "datePublished": "2019",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Bhavya G"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "Ravikant S"
+        },
+        {
+          "@type": "Person",
+          "name": "Geetha N"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Emerging Technologies and Innovative Research"
+      },
+      "pagination": "8–12"
+    },
+    {
+      "@id": "https://www.tsijournals.com/articles/a-study-of-interaction-between-low-frequency-sound-waves-and-germination-of-cowpea-seeds-vigna-unguiculata.pdf",
+      "@type": "ScholarlyArticle",
+      "name": "A Study of Interaction between Low Frequency Sound Waves and Germination of Cowpea Seeds (Vigna unguiculata)",
+      "url": "https://www.tsijournals.com/articles/a-study-of-interaction-between-low-frequency-sound-waves-and-germination-of-cowpea-seeds-vigna-unguiculata.pdf",
+      "datePublished": "2018",
+      "author": [
+        {
+          "@id": "https://orcid.org/0000-0002-2707-5067"
+        },
+        {
+          "@type": "Person",
+          "name": "Ashika P"
+        },
+        {
+          "@type": "Person",
+          "name": "Bhavya G"
+        },
+        {
+          "@type": "Person",
+          "name": "Geetha N"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "BioTechnology: An Indian Journal"
+      },
+      "pagination": "159",
+      "sameAs": [
+        "https://openalex.org/works/W7006073121"
+      ]
+    }
+  ]
+}
