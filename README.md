@@ -42,6 +42,8 @@ Repository: **[Arduino-Projects](https://github.com/abhijith-padukana/Arduino-Pr
 
 My work appears under **Abhijith Padukana**, **Padukana Abhijith**, **Abhijith P.** and **P. Abhijith**. OpenAlex lists my [University of Mysore research](https://openalex.org/authors/A5021318096) and [veterinary instrumentation paper](https://openalex.org/authors/A5057022448) under separate author records.
 
+[BibTeX bibliography](https://github.com/abhijith-padukana/abhijith-padukana/blob/main/publications.bib) · [Researcher and publication data (JSON-LD)](https://github.com/abhijith-padukana/abhijith-padukana/blob/main/research.jsonld)
+
 <details>
 <summary>Publications · 7 journal articles and 2 book chapters</summary>
 
