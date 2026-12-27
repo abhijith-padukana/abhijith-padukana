@@ -36,9 +36,28 @@ Repository: **[Arduino-Projects](https://github.com/abhijith-padukana/Arduino-Pr
 
 ## Research identity
 
-- **ORCID:** [0000-0002-2707-5067](https://orcid.org/0000-0002-2707-5067)
-- **Website:** [abhijithpadukana.com](https://www.abhijithpadukana.com)
-- **Affiliation:** Nanobiotechnology Laboratory, Department of Studies in Biotechnology, University of Mysore
+[ORCID 0000-0002-2707-5067](https://orcid.org/0000-0002-2707-5067) · [Personal website](https://abhijithpadukana.com/) · [ResearchGate](https://www.researchgate.net/profile/Abhijith-Padukana)
+
+**Affiliation** Nanobiotechnology Laboratory, Department of Studies in Biotechnology, University of Mysore
+
+My work appears under **Abhijith Padukana**, **Padukana Abhijith**, **Abhijith P.** and **P. Abhijith**. OpenAlex lists my [University of Mysore research](https://openalex.org/authors/A5021318096) and [veterinary instrumentation paper](https://openalex.org/authors/A5057022448) under separate author records.
+
+<details>
+<summary>Publications · 7 journal articles and 2 book chapters</summary>
+
+| Year | Publication | Journal or book |
+| --- | --- | --- |
+| 2025 | [Biomagnetic resonance: an innovative approach for the mitigation of plant diseases](https://doi.org/10.1016/j.tplants.2024.12.011) | *Trends in Plant Science* |
+| 2024 | [Climate-Neutral Agriculture](https://doi.org/10.1079/9781800625037.0005) | *Climate Change and Food Security* |
+| 2023 | [Warhorses in soil bioremediation: Seed biopriming with PGPF secretome to phytostimulate crop health under heavy metal stress](https://doi.org/10.1016/j.envres.2022.114498) | *Environmental Research* |
+| 2022 | [Burn inducing device with temperature control to generate experimental cutaneous burn wounds in animal models](https://doi.org/10.51966/jvas.2022.53.1.18-21) | *Journal of Veterinary and Animal Sciences* |
+| 2022 | [Influence of magnetic nanoparticles on plant growth and stress adaptation in natural environments](https://www.researchgate.net/publication/359157623_Influence_of_magnetic_nanoparticles_on_plant_growth_and_stress_adaptation_in_natural_environments) | *The Life of Plants in a Changing Environment* |
+| 2021 | [Insights into nanomycoremediation: Secretomics and mycogenic biopolymer nanocomposites for heavy metal detoxification](https://doi.org/10.1016/j.jhazmat.2020.124541) | *Journal of Hazardous Materials* |
+| 2019 | [Characterization of Silver Nanoparticles from the Endangered Medicinal Plant Salacia chinensis and Analysis of its Bioactive Potentials](https://www.researchgate.net/publication/335984828_CHARACTERIZATION_OF_SILVER_NANOPARTICLES_FROM_THE_ENDANGERED_MEDICINAL_PLANT_SALACIA_CHINENSIS_AND_ANALYSIS_OF_ITS_BIOACTIVE_POTENTIALS) | *Life Science Edge* |
+| 2019 | [A Study on Antioxidant Activity and Membrane Integrity of Candida sp. Strain Y-01 Upon Pb Stress](https://www.jetir.org/view?paper=JETIRAD06002) | *Journal of Emerging Technologies and Innovative Research* |
+| 2018 | [A Study of Interaction between Low Frequency Sound Waves and Germination of Cowpea Seeds (Vigna unguiculata)](https://www.tsijournals.com/articles/a-study-of-interaction-between-low-frequency-sound-waves-and-germination-of-cowpea-seeds-vigna-unguiculata.pdf) | *BioTechnology: An Indian Journal* |
+
+</details>
 
 ## Repository philosophy
 
